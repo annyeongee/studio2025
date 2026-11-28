@@ -3,20 +3,20 @@
 
 <br/><br/><br/>
 
-# Portfolio
+# studio2025
 ![4](https://github.com/user-attachments/assets/476b4dc9-a588-4319-8af6-232b92cb00ac)
 
 <br/><br/>
 
 **Windows XPの感性を現代ウェブで再解釈した多言語個人ポートフォリオ**
-> 既存の履歴書では伝えることが難しい「自分らしいスタイル」と成長過程を明確に示すために、このポートフォリオを企画しました。Windows XPの親しみやすい視覚言語を現代ウェブで再解釈し、サイト内にまた別のサイトがあるような入れ子状のレイアウトでアイデンティティを表現しました。HTML・SCSS・JavaScript基盤のレスポンシブ構造と多言語コンテンツ管理、フィルター・モーダル中心のインタラクションを通じて、ユーザーは素早くプロジェクトを探索し、私の作業意図と学習記録を確認できます。
+> 既存の履歴書では伝えることが難しい「自分らしいスタイル」と成長過程を明確に示すために、studio2025を企画しました。Windows XPの親しみやすい視覚言語を現代ウェブで再解釈し、サイト内にまた別のサイトがあるような入れ子状のレイアウトでアイデンティティを表現しました。HTML・SCSS・JavaScript基盤のレスポンシブ構造と多言語コンテンツ管理、フィルター・モーダル中心のインタラクションを通じて、ユーザーは素早くプロジェクトを探索し、私の作業意図と学習記録を確認できます。
 
 <br/><br/><br/>
 
 ## Link
 - ライブサイト: https://annyeongee.github.io/studio2025/
-- 企画書 (Figma Slide): https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg/-webDesign--Personal-Portfolio--Project-Brief-?node-id=1-42&t=d5yEtWgpvqxSup7Y-1
-- デザインモックアップ (Figma): https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/-webDesign--Personal-Portfolio--Design-Brief-?node-id=4-95&t=ITv4Ae0KyzAnmM6b-1
+- 企画書 (Figma Slide): https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg
+- デザインモックアップ (Figma): https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1
 
 <br/>
 
@@ -65,7 +65,7 @@
 - 親しみやすい色彩とUIボキャブラリーで個人的な物語を視覚化
 
 `入れ子構造(サイト内の小さなサイト)`
-- ポートフォリオの個別プロジェクトが独立した経験のように感じられるよう設計
+- studio2025の個別プロジェクトが独立した経験のように感じられるよう設計
 
 <br/>
 

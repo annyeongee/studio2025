@@ -40,8 +40,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg/-webDesign--Personal-Portfolio--Project-Brief-?node-id=1-42&t=3OjvIDUj0UZ9pOy5-1",
-      designBrief: "https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/-webDesign--Personal-Portfolio--Design-Brief-?node-id=57-301&t=Qrrosx0KRa0y7xT5-1",
+      projectBrief: "https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg",
+      designBrief: "https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/studio2025"
     },
     {
@@ -83,8 +83,8 @@ const projectsContent = {
         { name: "SCSS", img: "../images/icon-scss.png" },
         { name: "GitHub", img: "../images/icon-github.png" },
       ],
-      projectBrief: "https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ/-webRedesign--MVDB--Project-Brief-?node-id=1-133&t=MBuNRfDVL79hPVaw-1",
-      designBrief: "https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/-webRedesign--MVDB--Design-Brief-?node-id=0-1&t=YuyekEJBVPiG4l90-1",
+      projectBrief: "https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ",
+      designBrief: "https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/project-mvdb?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-mvdb"
     },
     {
@@ -131,8 +131,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv/-webRedesign--National-Institute-of-Korean-Language--Project-Brief-?node-id=0-44&t=uFcGecKuI4QNFdpU-1",
-      designBrief: "https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/-webRedesign--National-Institute-of-Korean-Language--Design-Brief-?m=auto&t=BNfrGLu3OxDAFy6g-1",
+      projectBrief: "https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv",
+      designBrief: "https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/project-koreanlanguage?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-koreanlanguage"
     },
     {
@@ -182,8 +182,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH/-webRedesin--NASA--Project-Brief-?node-id=1-42&t=6FjQDEEbmZUDDFOm-1",
-      designBrief: "https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/-webRedesin--NASA--Design-Brief-?node-id=3-2&t=ekRLtqV0vk1BIIYz-1",
+      projectBrief: "https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH",
+      designBrief: "https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/project-nasa?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-nasa"
     },
     {
@@ -238,8 +238,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/bS0jrjF6AMhiay3JRl1A24/-webRedesign--National-Museum-Foundation-of-Korea--Project-Brief-?node-id=1-111&t=e5RHA85n6pX3zpWF-1",
-      designBrief: "https://www.figma.com/design/Y5N7O28Im9YE5pOPUX2djZ/-webRedesign--National-Museum-Foundation-of-Korea--Design-Brief-?node-id=4-3&t=DkB2tyA2MGimev2o-1",
+      projectBrief: "https://www.figma.com/deck/bS0jrjF6AMhiay3JRl1A24",
+      designBrief: "https://www.figma.com/design/Y5N7O28Im9YE5pOPUX2djZ/project-museumfoundation?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-museumfoundation"
     },
     {
@@ -292,7 +292,7 @@ const projectsContent = {
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
       projectBrief: "https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ",
-      designBrief: "https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/-webRedesign--Studio-Ghibli--Design-Brief-?m=auto&t=kGXt5AZ6kWFmkMSX-1",
+      designBrief: "https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/project-ghibli?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-ghibli"
     },
     {
@@ -336,7 +336,7 @@ const projectsContent = {
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
       projectBrief: "https://www.figma.com/deck/BugzopNrsoWS7gA4SzW5K5",
-      designBrief: "https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/-webRedesign--Lotteria--Design-Brief-?node-id=0-1&t=cbmB4IY4sSod5cNs-1",
+      designBrief: "https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/project-lotteria?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-lotteria"
     },
     {
@@ -377,8 +377,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" },
       ],
-      projectBrief: "https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk/-webRedesign--Wild-Rift--Project-Brief-?node-id=3-42&t=Y0aYs1iOPMhIORN8-1",
-      designBrief: "https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/-webRedesign--Wild-Rift--Design-Brief-?node-id=2-2&t=IwvJccLDuHXAiFHV-1",
+      projectBrief: "https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk",
+      designBrief: "https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/project-wildrift?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-wildrift"
     },
     {
@@ -472,8 +472,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg/-webDesign--Personal-Portfolio--Project-Brief-?node-id=1-42&t=3OjvIDUj0UZ9pOy5-1",
-      designBrief: "https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/-webDesign--Personal-Portfolio--Design-Brief-?node-id=57-301&t=Qrrosx0KRa0y7xT5-1",
+      projectBrief: "https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg",
+      designBrief: "https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/studio2025"
     },
     {
@@ -515,8 +515,8 @@ const projectsContent = {
         { name: "SCSS", img: "../images/icon-scss.png" },
         { name: "GitHub", img: "../images/icon-github.png" },
       ],
-      projectBrief: "https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ/-webRedesign--MVDB--Project-Brief-?node-id=1-133&t=MBuNRfDVL79hPVaw-1",
-      designBrief: "https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/-webRedesign--MVDB--Design-Brief-?node-id=0-1&t=YuyekEJBVPiG4l90-1",
+      projectBrief: "https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ",
+      designBrief: "https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/project-mvdb?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-mvdb"
     },
     {
@@ -563,8 +563,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv/-webRedesign--National-Institute-of-Korean-Language--Project-Brief-?node-id=0-44&t=uFcGecKuI4QNFdpU-1",
-      designBrief: "https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/-webRedesign--National-Institute-of-Korean-Language--Design-Brief-?m=auto&t=BNfrGLu3OxDAFy6g-1",
+      projectBrief: "https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv",
+      designBrief: "https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/project-koreanlanguage?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-koreanlanguage"
     },
     {
@@ -614,8 +614,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH/-webRedesin--NASA--Project-Brief-?node-id=1-42&t=6FjQDEEbmZUDDFOm-1",
-      designBrief: "https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/-webRedesin--NASA--Design-Brief-?node-id=3-2&t=ekRLtqV0vk1BIIYz-1",
+      projectBrief: "https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH",
+      designBrief: "https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/project-nasa?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-nasa"
     },
     {
@@ -670,8 +670,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/bS0jrjF6AMhiay3JRl1A24/-webRedesign--National-Museum-Foundation-of-Korea--Project-Brief-?node-id=1-111&t=e5RHA85n6pX3zpWF-1",
-      designBrief: "https://www.figma.com/design/Y5N7O28Im9YE5pOPUX2djZ/-webRedesign--National-Museum-Foundation-of-Korea--Design-Brief-?node-id=4-3&t=DkB2tyA2MGimev2o-1",
+      projectBrief: "https://www.figma.com/deck/bS0jrjF6AMhiay3JRl1A24",
+      designBrief: "https://www.figma.com/design/Y5N7O28Im9YE5pOPUX2djZ/project-museumfoundation?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-museumfoundation"
     },
     {
@@ -724,7 +724,7 @@ const projectsContent = {
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
       projectBrief: "https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ",
-      designBrief: "https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/-webRedesign--Studio-Ghibli--Design-Brief-?m=auto&t=kGXt5AZ6kWFmkMSX-1",
+      designBrief: "https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/project-ghibli?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-ghibli"
     },
     {
@@ -768,7 +768,7 @@ const projectsContent = {
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
       projectBrief: "https://www.figma.com/deck/BugzopNrsoWS7gA4SzW5K5",
-      designBrief: "https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/-webRedesign--Lotteria--Design-Brief-?node-id=0-1&t=cbmB4IY4sSod5cNs-1",
+      designBrief: "https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/project-lotteria?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-lotteria"
     },
     {
@@ -809,8 +809,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" },
       ],
-      projectBrief: "https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk/-webRedesign--Wild-Rift--Project-Brief-?node-id=3-42&t=Y0aYs1iOPMhIORN8-1",
-      designBrief: "https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/-webRedesign--Wild-Rift--Design-Brief-?node-id=2-2&t=IwvJccLDuHXAiFHV-1",
+      projectBrief: "https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk",
+      designBrief: "https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/project-wildrift?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-wildrift"
     },
     
@@ -905,8 +905,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg/-webDesign--Personal-Portfolio--Project-Brief-?node-id=1-42&t=3OjvIDUj0UZ9pOy5-1",
-      designBrief: "https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/-webDesign--Personal-Portfolio--Design-Brief-?node-id=57-301&t=Qrrosx0KRa0y7xT5-1",
+      projectBrief: "https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg",
+      designBrief: "https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/studio2025"
     },
     {
@@ -948,8 +948,8 @@ const projectsContent = {
         { name: "SCSS", img: "../images/icon-scss.png" },
         { name: "GitHub", img: "../images/icon-github.png" },
       ],
-      projectBrief: "https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ/-webRedesign--MVDB--Project-Brief-?node-id=1-133&t=MBuNRfDVL79hPVaw-1",
-      designBrief: "https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/-webRedesign--MVDB--Design-Brief-?node-id=0-1&t=YuyekEJBVPiG4l90-1",
+      projectBrief: "https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ",
+      designBrief: "https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/project-mvdb?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-mvdb"
     },
     {
@@ -996,8 +996,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv/-webRedesign--National-Institute-of-Korean-Language--Project-Brief-?node-id=0-44&t=uFcGecKuI4QNFdpU-1",
-      designBrief: "https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/-webRedesign--National-Institute-of-Korean-Language--Design-Brief-?m=auto&t=BNfrGLu3OxDAFy6g-1",
+      projectBrief: "https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv",
+      designBrief: "https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/project-koreanlanguage?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-koreanlanguage"
     },
     {
@@ -1047,8 +1047,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH/-webRedesin--NASA--Project-Brief-?node-id=1-42&t=6FjQDEEbmZUDDFOm-1",
-      designBrief: "https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/-webRedesin--NASA--Design-Brief-?node-id=3-2&t=ekRLtqV0vk1BIIYz-1",
+      projectBrief: "https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH",
+      designBrief: "https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/project-nasa?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-nasa"
     },
     {
@@ -1103,8 +1103,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
-      projectBrief: "https://www.figma.com/deck/bS0jrjF6AMhiay3JRl1A24/-webRedesign--National-Museum-Foundation-of-Korea--Project-Brief-?node-id=1-111&t=e5RHA85n6pX3zpWF-1",
-      designBrief: "https://www.figma.com/design/Y5N7O28Im9YE5pOPUX2djZ/-webRedesign--National-Museum-Foundation-of-Korea--Design-Brief-?node-id=4-3&t=DkB2tyA2MGimev2o-1",
+      projectBrief: "https://www.figma.com/deck/bS0jrjF6AMhiay3JRl1A24",
+      designBrief: "https://www.figma.com/design/Y5N7O28Im9YE5pOPUX2djZ/project-museumfoundation?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-museumfoundation"
     },
     {
@@ -1157,7 +1157,7 @@ const projectsContent = {
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
       projectBrief: "https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ",
-      designBrief: "https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/-webRedesign--Studio-Ghibli--Design-Brief-?m=auto&t=kGXt5AZ6kWFmkMSX-1",
+      designBrief: "https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/project-ghibli?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-ghibli"
     },
     {
@@ -1201,7 +1201,7 @@ const projectsContent = {
         { name: "Notion", img: "../images/icon-notion.png" }
       ],
       projectBrief: "https://www.figma.com/deck/BugzopNrsoWS7gA4SzW5K5",
-      designBrief: "https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/-webRedesign--Lotteria--Design-Brief-?node-id=0-1&t=cbmB4IY4sSod5cNs-1",
+      designBrief: "https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/project-lotteria?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-lotteria"
     },
     {
@@ -1242,8 +1242,8 @@ const projectsContent = {
         { name: "GitHub", img: "../images/icon-github.png" },
         { name: "Notion", img: "../images/icon-notion.png" },
       ],
-      projectBrief: "https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk/-webRedesign--Wild-Rift--Project-Brief-?node-id=3-42&t=Y0aYs1iOPMhIORN8-1",
-      designBrief: "https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/-webRedesign--Wild-Rift--Design-Brief-?node-id=2-2&t=IwvJccLDuHXAiFHV-1",
+      projectBrief: "https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk",
+      designBrief: "https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/project-wildrift?m=auto&t=y4JyuIv1TENEOeXH-1",
       gitHub: "https://github.com/annyeongee/project-wildrift"
     },
     {

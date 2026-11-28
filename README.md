@@ -3,20 +3,20 @@
 
 <br/><br/><br/>
 
-# Portfolio
+# studio2025
 ![4](https://github.com/user-attachments/assets/476b4dc9-a588-4319-8af6-232b92cb00ac)
 
 <br/><br/>
 
 **Windows XP 감성을 현대 웹으로 재해석한 다국어 개인 포트폴리오**
-> 기존 이력서로는 전달하기 어려운 ‘나만의 스타일’과 성장 과정을 명확히 보여주기 위해 이 포트폴리오를 기획했습니다. Windows XP의 친숙한 시각어를 현대 웹으로 재해석하여, 사이트 안에 또 다른 사이트가 있는 것 같은 중첩된 레이아웃으로 정체성을 표현했습니다. HTML·SCSS·JavaScript 기반의 반응형 구조와 다국어 콘텐츠 관리, 필터·모달 중심의 인터랙션을 통해 사용자는 빠르게 프로젝트를 탐색하고 제 작업 의도와 학습 기록을 확인할 수 있습니다.
+> 기존 이력서로는 전달하기 어려운 ‘나만의 스타일’과 성장 과정을 명확히 보여주기 위해 studio2025를 기획했습니다. Windows XP의 친숙한 시각어를 현대 웹으로 재해석하여, 사이트 안에 또 다른 사이트가 있는 것 같은 중첩된 레이아웃으로 정체성을 표현했습니다. HTML·SCSS·JavaScript 기반의 반응형 구조와 다국어 콘텐츠 관리, 필터·모달 중심의 인터랙션을 통해 사용자는 빠르게 프로젝트를 탐색하고 제 작업 의도와 학습 기록을 확인할 수 있습니다.
 
 <br/><br/><br/>
 
 ## Link
 - 바로가기 (Web-site): https://annyeongee.github.io/studio2025/
-- 기획서 (Figma Slide): https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg/-webDesign--Personal-Portfolio--Project-Brief-?node-id=1-42&t=d5yEtWgpvqxSup7Y-1
-- 디자인 시안 (Figma): https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/-webDesign--Personal-Portfolio--Design-Brief-?node-id=4-95&t=ITv4Ae0KyzAnmM6b-1
+- 기획서 (Figma Slide): https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg
+- 디자인 시안 (Figma): https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1
 
 <br/>
 
@@ -65,7 +65,7 @@
 - 친숙한 색채와 UI 어휘로 개인적 서사를 시각화
 
 `중첩된 구조(사이트 안의 작은 사이트)`
-- 포트폴리오의 개별 프로젝트가 독립된 경험처럼 느껴지게 설계
+- studio2025의 개별 프로젝트가 독립된 경험처럼 느껴지게 설계
 
 <br/>
 

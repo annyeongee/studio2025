@@ -3,20 +3,20 @@
 
 <br/><br/><br/>
 
-# Portfolio
+# studio2025
 ![4](https://github.com/user-attachments/assets/476b4dc9-a588-4319-8af6-232b92cb00ac)
 
 <br/><br/>
 
 **A multilingual personal portfolio reinterpreting Windows XP aesthetics for the modern web**
-> I planned this portfolio to clearly showcase my unique style and growth process that would be difficult to convey through a traditional resume. By reinterpreting the familiar visual language of Windows XP for modern web, I expressed my identity through nested layouts that feel like a website within a website. Through responsive structure based on HTML·SCSS·JavaScript, multilingual content management, and filter/modal-centered interactions, users can quickly explore projects and understand my work intentions and learning records.
+> I planned studio2025 to clearly showcase my unique style and growth process that would be difficult to convey through a traditional resume. By reinterpreting the familiar visual language of Windows XP for modern web, I expressed my identity through nested layouts that feel like a website within a website. Through responsive structure based on HTML·SCSS·JavaScript, multilingual content management, and filter/modal-centered interactions, users can quickly explore projects and understand my work intentions and learning records.
 
 <br/><br/><br/>
 
 ## Link
 - Live Site: https://annyeongee.github.io/studio2025/
-- Project Brief (Figma Slide): https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg/-webDesign--Personal-Portfolio--Project-Brief-?node-id=1-42&t=d5yEtWgpvqxSup7Y-1
-- Design Mockup (Figma): https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/-webDesign--Personal-Portfolio--Design-Brief-?node-id=4-95&t=ITv4Ae0KyzAnmM6b-1
+- Project Brief (Figma Slide): https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg
+- Design Mockup (Figma): https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1
 
 <br/>
 
@@ -65,7 +65,7 @@ In today's environment where countless designers and developers are active, havi
 - Visualized personal narrative through familiar colors and UI vocabulary
 
 `Nested Structure (Small site within a site)`
-- Designed so individual projects in the portfolio feel like independent experiences
+- Designed so individual projects in studio2025 feel like independent experiences
 
 <br/>
 
