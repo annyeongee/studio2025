@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/dkssud-dus/portfolio/blob/main/README_en.md) | [한국어](https://github.com/dkssud-dus/portfolio/blob/main/README.md) | [日本語](https://github.com/dkssud-dus/portfolio/blob/main/README_ja.md)
+[English](https://github.com/annyeongee/studio2025/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/studio2025/blob/main/README.md) | [日本語](https://github.com/annyeongee/studio2025/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,7 +14,7 @@
 <br/><br/><br/>
 
 ## Link
-- 바로가기 (Web-site): https://dkssud-dus.github.io/portfolio/
+- 바로가기 (Web-site): https://annyeongee.github.io/studio2025/
 - 기획서 (Figma Slide): https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg/-webDesign--Personal-Portfolio--Project-Brief-?node-id=1-42&t=d5yEtWgpvqxSup7Y-1
 - 디자인 시안 (Figma): https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/-webDesign--Personal-Portfolio--Design-Brief-?node-id=4-95&t=ITv4Ae0KyzAnmM6b-1
 
@@ -102,7 +102,7 @@
 
 <br/>
 
-### [Main Page](https://dkssud-dus.github.io/portfolio/)
+### [Main Page](https://annyeongee.github.io/studio2025/)
 
 <details>
   <summary>Click to expand</summary>
@@ -154,7 +154,7 @@
 
 <br/>
 
-### [Sub Page: Works](https://dkssud-dus.github.io/portfolio/pages/works.html)
+### [Sub Page: Works](https://annyeongee.github.io/studio2025/pages/works.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -191,7 +191,7 @@
 <br/>
 
 ## Contact
-- GitHub: https://github.com/dkssud-dus
+- GitHub: https://github.com/annyeongee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 
